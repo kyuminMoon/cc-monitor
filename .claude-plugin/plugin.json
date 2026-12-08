@@ -1,0 +1,6 @@
+{
+  "name": "model-routing",
+  "version": "0.1.0",
+  "description": "Live pane showing which model runs the main session, the advisor's consults, and each subagent's model and status",
+  "types": "./types/index.d.ts"
+}

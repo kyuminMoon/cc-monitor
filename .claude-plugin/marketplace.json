@@ -1,0 +1,5 @@
+{
+  "name": "claude-code-monitor",
+  "owner": { "name": "kmmoon" },
+  "plugins": [{ "name": "model-routing", "source": "./" }]
+}
